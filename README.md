@@ -49,6 +49,12 @@ One Swift file (`DisplayDial.swift`), about 400 lines of SwiftUI:
 - Vivid colours switches the display's ColorSync profile.
 - Settings are kept in `UserDefaults`.
 
+## Free and open source
+
+DisplayDial is free, and always will be. You're welcome to use it, change it, fork it and build your own tools on top of it. The MIT license lets you do all of that, including in commercial projects, as long as you keep the license notice.
+
+Ideas, bug reports and pull requests are welcome: open an issue or send a PR. Everything lives in one Swift file, so it's an easy place to start.
+
 ## License
 
-MIT
+[MIT](LICENSE)
